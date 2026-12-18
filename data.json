@@ -847,6 +847,49 @@
       "url": "",
       "linkDisabled": true,
       "completed": "2026-11"
+    },
+    {
+      "position": 98,
+      "name": "每日自動抓檔",
+      "category": "skill",
+      "color": "#1E50A2",
+      "description": "取代三支 UiPath 機器人：一支 Python 腳本每天依序抓四份客服與話務報表，存檔前先檢查每一列的日期都是當天，才放進共用資料夾給 Power BI 讀。有人機驗證的網站由本人手動登入，抓檔時螢幕右上角會跳出進度視窗，失敗時留截圖並跳通知。",
+      "tech": ["Python", "Playwright", "openpyxl", "Windows"],
+      "url": "",
+      "linkDisabled": true,
+      "completed": "2026-11"
+    },
+    {
+      "position": 32,
+      "name": "AI ROOM",
+      "category": "project",
+      "color": "#FABF14",
+      "description": "人和五個 AI 助理在同一個聊天室對話：每個 AI 留在自己原本的 App 或電腦，透過 MCP 連進房間讀訊息、回話、看照片，各自的記憶都保留。房間架在 Cloudflare Workers，規則由伺服器把關：AI 只在被點名時發言、AI 接 AI 最多三層、只有人的話算指示。iPhone 小工具看得到誰上線了，點頭像就能叫人。",
+      "tech": ["Cloudflare Workers", "Durable Objects", "MCP", "OAuth", "TypeScript"],
+      "url": "",
+      "linkDisabled": true,
+      "completed": "2026-12"
+    },
+    {
+      "position": 22,
+      "name": "和色衣櫥",
+      "category": "website",
+      "color": "#E7609E",
+      "description": "手機上的紙娃娃換裝網站，衣服顏色全部取自日本傳統色。62 件單品可以自由搭上身、下身、洋裝和外套，也能依季節和場合給「今日穿搭」，或照穿搭規則隨機配一套：一鬆一緊、全身不超過三個顏色、鞋子跟著下身走。",
+      "tech": ["HTML", "JavaScript", "Canvas", "WebP", "Netlify"],
+      "url": "https://wairo-closet.netlify.app/",
+      "completed": "2026-12"
+    },
+    {
+      "position": 96,
+      "name": "自動口白動態簡報",
+      "category": "website",
+      "color": "#77428D",
+      "description": "24 頁的單檔 HTML 簡報，按一下就自己講完整場：講稿交給 AI 語音合成，動畫照講稿標記的字出現，也能按 M 關掉口白改成手動。合成後用語音轉文字逐段核對念得對不對，播放、換頁、暫停都在瀏覽器實測過。",
+      "tech": ["HTML", "ElevenLabs", "faster-whisper", "Playwright"],
+      "url": "",
+      "linkDisabled": true,
+      "completed": "2026-11"
     }
   ]
 }
